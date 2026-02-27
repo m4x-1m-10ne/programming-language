@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Язык программирования Rust</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css" type="text/css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-cogs"></i>
+                Rust
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#about">Визитка</a></li>
+                    <li><a href="#history">История</a></li>
+                    <li><a href="#features">Особенности</a></li>
+                    <li><a href="#resources">Ресурсы</a></li>
+                    <li><a href="#applications">Применение</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Язык программирования Rust</h1>
+            <p>Безопасность, скорость и параллелизм. Rust — это язык, который позволяет создавать быстрые и надёжные приложения, предотвращая ошибки сегментации и обеспечивая безопасность работы с памятью.</p>
+            <p>Разрабатывайте системное ПО, веб-сервисы, встраиваемые системы и многое другое с уверенностью в безопасности и производительности.</p>
+            <a href="#about" class="cta-button">Узнать больше</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">Визитка языка</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p><span class="rust-highlight">Rust</span> — это мультипарадигмальный язык программирования, разработанный для обеспечения <span class="rust-highlight">безопасности памяти</span>, <span class="rust-highlight">параллелизма</span> и <span class="rust-highlight">производительности</span>.</p>
+                    <p>Главной особенностью Rust является система владения (ownership) с проверкой заимствований, которая обеспечивает безопасность работы с памятью во время компиляции, без необходимости в сборщике мусора.</p>
+                    <p>Rust идеально подходит для системного программирования, веб-серверов, встраиваемых систем, криптографии и других областей, где важны надежность и производительность.</p>
+                    <p>Язык постоянно развивается и поддерживается активным сообществом. С 2016 года Rust становится самым любимым языком программирования согласно ежегодным опросам Stack Overflow.</p>
+                </div>
+                <div class="rust-logo">
+                    <div class="rust-logo-circle">
+                        <span>Rust</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="history">
+        <div class="container">
+            <h2 class="section-title">История создания</h2>
+            <div class="history-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2006</div>
+                    <div class="timeline-content">
+                        <h3>Начало разработки</h3>
+                        <p>Разработка Rust началась как персональный проект Грейдона Хора, сотрудника Mozilla Research. Первоначально язык назывался "rust" как игра слов (rust переводится как "ржавчина", ассоциируясь с надежностью и долговечностью).</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2010</div>
+                    <div class="timeline-content">
+                        <h3>Анонсирование Mozilla</h3>
+                        <p>Mozilla официально анонсировала Rust как проект компании. К этому моменту язык переписали с нуля, создав новый дизайн и реализацию, которые стали основой для современного Rust.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2015</div>
+                    <div class="timeline-content">
+                        <h3>Выход Rust 1.0</h3>
+                        <p>Первая стабильная версия Rust 1.0 была выпущена 15 мая 2015 года. Это стало важной вехой, гарантирующей стабильность языка и обратную совместимость для будущих версий.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2021</div>
+                    <div class="timeline-content">
+                        <h3>Фонд Rust</h3>
+                        <p>Создан Rust Foundation — независимая некоммерческая организация, которая взяла на себя управление развитием языка и экосистемы при поддержке компаний Microsoft, Google, Amazon и других.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="container">
+            <h2 class="section-title">Ключевые особенности</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Безопасность памяти</h3>
+                    <p>Система владения и проверки заимствований предотвращает ошибки сегментации, висячие указатели и гонки данных во время компиляции.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>Высокая производительность</h3>
+                    <p>Rust компилируется в нативный код, что обеспечивает производительность, сравнимую с C и C++, без ущерба для безопасности.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3>Параллелизм без гонок</h3>
+                    <p>Система типов Rust гарантирует безопасность при работе с параллельными вычислениями, предотвращая гонки данных на этапе компиляции.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-toolbox"></i>
+                    </div>
+                    <h3>Отличные инструменты</h3>
+                    <p>Cargo (менеджер пакетов), Rustfmt (форматирование кода), Clippy (линтер) и встроенная документация делают разработку приятной и эффективной.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+                    <h3>Кроссплатформенность</h3>
+                    <p>Rust поддерживает множество платформ: Windows, Linux, macOS, WebAssembly, встраиваемые системы и даже ядро Linux.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Активное сообщество</h3>
+                    <p>Rust известен своим дружелюбным и поддерживающим сообществом, которое ценит качество кода и взаимопомощь.</p>
+                </div>
+            </div>
+            
+            <div class="code-example">
+                <div class="code-header">
+                    <div class="code-title">Пример кода на Rust</div>
+                    <button class="copy-btn" id="copyBtn">Копировать</button>
+                </div>
+                <pre id="codeBlock"><code><span class="code-keyword">fn</span> <span class="code-function">main</span>() {
+    <span class="code-comment">// Привет, Rust!</span>
+    <span class="code-keyword">let</span> greeting = <span class="code-string">"Привет, Rust!"</span>;
+    <span class="code-function">println!</span>(<span class="code-string">"{}"</span>, greeting);
+    
+    <span class="code-comment">// Работа с памятью: система владения</span>
+    <span class="code-keyword">let</span> s1 = <span class="code-type">String</span>::<span class="code-function">from</span>(<span class="code-string">"hello"</span>);
+    <span class="code-keyword">let</span> s2 = s1; <span class="code-comment">// s1 больше не доступен (перемещение)</span>
+    
+    <span class="code-comment">// Безопасные ссылки</span>
+    <span class="code-keyword">let</span> s3 = &s2; <span class="code-comment">// Неизменяемая ссылка</span>
+    <span class="code-keyword">let</span> s4 = &s2; <span class="code-comment">// Еще одна неизменяемая ссылка</span>
+    
+    <span class="code-function">println!</span>(<span class="code-string">"s2 = {}, s3 = {}, s4 = {}"</span>, s2, s3, s4);
+    
+    <span class="code-comment">// Сопоставление с образцом</span>
+    <span class="code-keyword">let</span> number = <span class="code-type">Some</span>(7);
+    <span class="code-keyword">match</span> number {
+        <span class="code-type">Some</span>(x) <span class="code-keyword">if</span> x &lt; 5 => <span class="code-function">println!</span>(<span class="code-string">"Меньше пяти"</span>),
+        <span class="code-type">Some</span>(x) => <span class="code-function">println!</span>(<span class="code-string">"Число: {}"</span>, x),
+        <span class="code-type">None</span> => <span class="code-function">println!</span>(<span class="code-string">"Нет числа"</span>),
+    }
+}</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <section id="resources">
+        <div class="container">
+            <h2 class="section-title">Ресурсы для изучения</h2>
+            <div class="resources-container">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Официальная документация</h3>
+                    <p>Исчерпывающая документация по языку Rust, включающая "Книгу Rust", стандартную библиотеку и руководства по инструментам.</p>
+                    <a href="https://www.rust-lang.org/learn" target="_blank" class="resource-link">Перейти к документации →</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h3>Онлайн-курсы</h3>
+                    <p>Бесплатные и платные курсы для изучения Rust с нуля, включая интерактивные учебники и видеоуроки.</p>
+                    <a href="https://doc.rust-lang.org/rust-by-example/" target="_blank" class="resource-link">Rust на примерах →</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Сообщество</h3>
+                    <p>Форумы, Discord-серверы и локальные сообщества Rustaceans, где можно задать вопросы и пообщаться с другими разработчиками.</p>
+                    <a href="https://www.reddit.com/r/rust/" target="_blank" class="resource-link">Присоединиться к сообществу →</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Пакеты и библиотеки</h3>
+                    <p>Официальный реестр пакетов Crates.io содержит тысячи библиотек для решения различных задач.</p>
+                    <a href="https://crates.io" target="_blank" class="resource-link">Поиск библиотек →</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <h3>Блоги и новости</h3>
+                    <p>Официальный блог Rust, еженедельные дайджесты и статьи от сообщества о новых возможностях языка.</p>
+                    <a href="https://blog.rust-lang.org/" target="_blank" class="resource-link">Читать блог →</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Инструменты разработки</h3>
+                    <p>Rust Analyzer, Cargo, Clippy и другие инструменты, которые делают разработку на Rust эффективной и приятной.</p>
+                    <a href="https://rust-analyzer.github.io/" target="_blank" class="resource-link">Инструменты →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="applications">
+        <div class="container">
+            <h2 class="section-title">Области применения</h2>
+            <div class="applications-container">
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h4>Веб-серверы</h4>
+                    <p>Высокопроизводительные бэкенды на Actix, Rocket</p>
+                </div>
+                
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h4>Игровые движки</h4>
+                    <p>Bevy, Amethyst для создания игр</p>
+                </div>
+                
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h4>Встраиваемые системы</h4>
+                    <p>IoT, микроконтроллеры, ядро Linux</p>
+                </div>
+                
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h4>Криптография</h4>
+                    <p>Безопасные приложения, блокчейн</p>
+                </div>
+                
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h4>WebAssembly</h4>
+                    <p>Веб-приложения с высокой производительностью</p>
+                </div>
+                
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h4>Сетевые приложения</h4>
+                    <p>Маршрутизаторы, прокси, балансировщики</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-cogs"></i> Rust
+                </div>
+                <div class="footer-text">
+                    Rust — язык системного программирования, который работает невероятно быстро, предотвращает segfault и гарантирует безопасность работы с памятью.
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://github.com/rust-lang" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://twitter.com/rustlang" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://discord.gg/rust-lang" target="_blank"><i class="fab fa-discord"></i></a>
+                    <a href="https://www.reddit.com/r/rust/" target="_blank"><i class="fab fa-reddit"></i></a>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2026 Язык программирования Rust. Сайт создан в образовательных целях.</p>
+                <p>Официальный сайт: <a href="https://www.rust-lang.org" style="color: var(--rust-orange);">rust-lang.org</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
